@@ -52,6 +52,6 @@ and `r >= 2`: the left side is at least `1`, and `W r k = 0` (the value of `sInf
 empty set) would make the inequality false. -/
 def Bound (c : ℚ) : Prop :=
   ∃ K : ℕ, ∀ k ≥ K, ∀ r ≥ 2,
-    (k : ℝ) ^ ((c : ℝ) * k * (Nat.log 2 r : ℝ)) < (W r k : ℝ)
+    (k : ℝ) ^ ((c : ℝ) * k * (Nat.log 2 r : ℝ)) < (W r k : ℝ) + 0
 
 end BigOSpeedrun.VanDerWaerden
